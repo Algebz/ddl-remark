@@ -1,0 +1,21 @@
+# Personal data / exports
+*.db
+*.db-*
+*.sqlite*
+*.log
+state.json
+.env
+.env.*
+*.lnk
+*.zip
+# Development
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
